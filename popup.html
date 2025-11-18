@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>FocusFlow</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>FocusFlow</h2>
+
+      <form id="taskForm">
+        <input id="title" placeholder="New task title" required />
+        <div class="row">
+          <select id="category">
+            <option value="Study">Study</option>
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+          </select>
+          <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+          </select>
+          <button id="addBtn" type="submit">Add</button>
+        </div>
+      </form>
+
+      <div id="summary">
+        <span id="totalLabel">Total today: </span><span id="totalTime">0m</span>
+      </div>
+
+      <ul id="tasksList"></ul>
+
+      <div class="footer">
+        <button id="clearCompleted">Clear completed</button>
+        <button id="exportBtn">Export</button>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
